@@ -1,0 +1,11 @@
+# schema: https://scanner.dev/schema/scanner-detection-rule.v1.json
+name: Test Enabled Not Specified
+description: Day is testing.
+severity: Low
+query_text: |-
+  %ingest.source_type:"aws:cloudtrail"
+  | where @q.count > 0
+time_range_s: 300
+run_frequency_s: 60
+event_sink_keys:
+tags:
