@@ -1,5 +1,5 @@
 # schema: https://scanner.dev/schema/scanner-detection-rule.v1.json
-name: Test Enabled Not Specified
+name: Test Enabled Not Specified (ddfisher)
 description: Day is testing.
 severity: Low
 query_text: |-

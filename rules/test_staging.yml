@@ -1,5 +1,5 @@
 # schema: https://scanner.dev/schema/scanner-detection-rule.v1.json
-name: Test Staging
+name: Test Staging (ddfisher)
 description: Day is testing.
 enabled: Staging
 severity: Low
